@@ -1,0 +1,32 @@
+{
+ "_note": "CC0 assets from polyhaven.com. Textures: 1k JPG (diff, nor_gl, rough). Models: 1k glTF. HDRI: 1k. Run scripts/fetch_polyhaven.py after editing.",
+ "textures": [
+  "asphalt_02",
+  "hexagonal_concrete_paving",
+  "painted_plaster_wall",
+  "painted_metal_shutter",
+  "corrugated_iron",
+  "wood_table_001",
+  "concrete_wall_008",
+  "dirty_tiles"
+ ],
+ "models": [
+  "street_rat",
+  "plastic_monobloc_chair_01",
+  "plastic_crate_01",
+  "potted_plant_01",
+  "potted_plant_02",
+  "potted_plant_04",
+  "exterior_aircon_unit",
+  "modular_electric_cables",
+  "power_box_01",
+  "metal_trash_can",
+  "trashbag",
+  "cardboard_box_01",
+  "plastic_broom",
+  "wicker_basket_01",
+  "utility_box_01",
+  "rollershutter_door"
+ ],
+ "hdri": "urban_street_01"
+}

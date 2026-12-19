@@ -1,0 +1,718 @@
+{
+ "fps": 30,
+ "duration_s": 55.73,
+ "vo_end_s": 55.03,
+ "acts": [
+  {
+   "id": "A1",
+   "t": 0.0,
+   "mood": "day",
+   "why": "a hot, hard-lit Hà Nội afternoon: the bounty and the boom",
+   "end": 40.94
+  },
+  {
+   "id": "A2",
+   "t": 40.94,
+   "mood": "dusk",
+   "why": "the explanation: the street at dusk, calmer, the banner glows",
+   "end": 50.55
+  },
+  {
+   "id": "A3",
+   "t": 50.55,
+   "mood": "sepia",
+   "why": "it really happened: the same street as an old photograph, Hà Nội 1902",
+   "end": 55.73
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "t": 0.0,
+   "lens": "desk",
+   "trans": "open",
+   "mood": "day",
+   "note": "a ward's folding desk: a stack of 5.000đ notes slams down; a rat climbs the stack and a cage drops over it",
+   "anchor": "\"nếu\"",
+   "end": 2.44
+  },
+  {
+   "id": "S02",
+   "t": 2.44,
+   "lens": "manhole",
+   "trans": "cut",
+   "mood": "day",
+   "note": "hard cut on the cage's slam: ground level; the manhole cover blows off, rats pour out at the lens",
+   "anchor": "\"thành\"",
+   "end": 5.57
+  },
+  {
+   "id": "S03",
+   "t": 5.57,
+   "lens": "balcony",
+   "trans": "whip",
+   "mood": "day",
+   "note": "a rat runs the wires and leaps over Vi's feet on her balcony; the camera rises over a street full of rats",
+   "anchor": "\"đây\"",
+   "end": 9.57
+  },
+  {
+   "id": "S04",
+   "t": 9.57,
+   "lens": "notice",
+   "trans": "cut",
+   "mood": "day",
+   "note": "hard cut on the loudspeaker's crackle: the official slaps up the bounty notice; Vi drops a tail in the tray and gets paid",
+   "anchor": "\"nên\"",
+   "end": 14.3
+  },
+  {
+   "id": "S05",
+   "t": 14.3,
+   "lens": "tally",
+   "trans": "push-through",
+   "mood": "day",
+   "note": "day one: Vi tips ten tails into the tray; the tally board behind reads 10",
+   "anchor": "\"ngày\"",
+   "end": 16.84
+  },
+  {
+   "id": "S06",
+   "t": 16.84,
+   "lens": "queue",
+   "trans": "whip",
+   "mood": "day",
+   "note": "a week later: the whole street queues with bags and baskets of tails; the board flips to 500",
+   "anchor": "\"tuần\"",
+   "end": 19.54
+  },
+  {
+   "id": "S07",
+   "t": 19.54,
+   "lens": "heap",
+   "trans": "push-through",
+   "mood": "day",
+   "note": "a month later: a mountain of tails buries the desk; the board flips to 5.000",
+   "anchor": "\"tháng\"",
+   "end": 21.76
+  },
+  {
+   "id": "S08",
+   "t": 21.76,
+   "lens": "cashbox",
+   "trans": "cut",
+   "mood": "day",
+   "note": "the official opens the cash box: empty; a moth flutters out",
+   "anchor": "\"tiền\" #2",
+   "end": 23.0
+  },
+  {
+   "id": "S09",
+   "t": 23.0,
+   "lens": "streetLow",
+   "trans": "whip",
+   "mood": "day",
+   "note": "yet the rats still run the street, past the lens",
+   "anchor": "\"nhưng\"",
+   "end": 26.06
+  },
+  {
+   "id": "S10",
+   "t": 26.06,
+   "lens": "ratMacro",
+   "trans": "push-through",
+   "mood": "day",
+   "note": "macro at rat height: every rat that runs by has no tail",
+   "anchor": "\"và\" #2",
+   "end": 27.93
+  },
+  {
+   "id": "S11",
+   "t": 27.93,
+   "lens": "alley",
+   "trans": "push-through",
+   "mood": "day",
+   "note": "the neighbor snips a tail, lets the rat go; it dives into a box and babies tumble out",
+   "anchor": "\"hóa\"",
+   "end": 32.59
+  },
+  {
+   "id": "S12",
+   "t": 32.59,
+   "lens": "farm",
+   "trans": "whip",
+   "mood": "day",
+   "note": "behind his house: stacked cages of rats, a hand-painted sign, the neighbor proud",
+   "anchor": "\"rồi\" #2",
+   "end": 35.77
+  },
+  {
+   "id": "S13",
+   "t": 35.77,
+   "lens": "notice",
+   "trans": "cut",
+   "mood": "day",
+   "note": "hard cut: the official panics and stamps HỦY over the notice",
+   "anchor": "\"phường\" #3",
+   "end": 38.22
+  },
+  {
+   "id": "S14",
+   "t": 38.22,
+   "lens": "farm2",
+   "trans": "cut",
+   "mood": "day",
+   "note": "the neighbor flings every cage open; the camera rises over a rat tide down the street",
+   "anchor": "\"thế\"",
+   "end": 40.94
+  },
+  {
+   "id": "S15",
+   "t": 40.94,
+   "lens": "banner",
+   "trans": "dissolve",
+   "mood": "day",
+   "note": "dusk: a banner unrolls across the street: HIỆU ỨNG RẮN HỔ MANG",
+   "anchor": "\"chuyện\"",
+   "end": 45.02
+  },
+  {
+   "id": "S16",
+   "t": 45.02,
+   "lens": "tallyClose",
+   "trans": "push-through",
+   "mood": "day",
+   "note": "the tally spins up and up, then the camera pulls back: rats all over the desk anyway",
+   "anchor": "\"khi\"",
+   "end": 50.55
+  },
+  {
+   "id": "S17",
+   "t": 50.55,
+   "lens": "sepia",
+   "trans": "dissolve",
+   "mood": "day",
+   "note": "the same street as an old photograph; an enamel sign: HÀ NỘI 1902",
+   "anchor": "\"và\" #3",
+   "end": 55.73
+  }
+ ],
+ "beats": [
+  {
+   "t": 0.3,
+   "move": "PUSH",
+   "dur": 0.7,
+   "word": "\"trả\"",
+   "prm": {
+    "frac": 0.1
+   },
+   "note": "ease in as the stack falls",
+   "shot": "S01"
+  },
+  {
+   "t": 0.78,
+   "move": "SHAKE",
+   "dur": 0.4,
+   "word": "\"tiền\" +0.02s",
+   "prm": {},
+   "note": "the stack slams on the desk",
+   "shot": "S01"
+  },
+  {
+   "t": 1.44,
+   "move": "PUSH",
+   "dur": 0.8,
+   "word": "\"chuột\"",
+   "prm": {
+    "frac": 0.2
+   },
+   "note": "follow the rat up the stack",
+   "shot": "S01"
+  },
+  {
+   "t": 2.0,
+   "move": "SHAKE",
+   "dur": 0.4,
+   "word": "\"bắt\" +0.00s",
+   "prm": {},
+   "note": "the cage slams down",
+   "shot": "S01"
+  },
+  {
+   "t": 4.13,
+   "move": "CRANE_UP",
+   "dur": 0.8,
+   "word": "\"đầy\" +-0.02s",
+   "prm": {
+    "up": 1.4,
+    "tilt": 0.9
+   },
+   "note": "rise with the flying cover",
+   "shot": "S02"
+  },
+  {
+   "t": 5.89,
+   "move": "WHIP",
+   "dur": 0.75,
+   "word": "\"đây\" +0.12s",
+   "prm": {
+    "pan": -22
+   },
+   "note": "pan with the rat along the wires into Vi",
+   "shot": "S03"
+  },
+  {
+   "t": 7.131,
+   "move": "CRANE_UP",
+   "dur": 1.3,
+   "word": "\"phường\" +-0.05s",
+   "prm": {
+    "to": "streetHigh"
+   },
+   "note": "rise over the whole street",
+   "shot": "S03"
+  },
+  {
+   "t": 8.491,
+   "move": "DOLLY_R",
+   "dur": 0.55,
+   "word": "\"hoành\" +0.05s",
+   "prm": {
+    "side": 0.9
+   },
+   "note": "track a convoy of rats",
+   "shot": "S03"
+  },
+  {
+   "t": 9.982,
+   "move": "PUSH",
+   "dur": 0.6,
+   "word": "\"treo\"",
+   "prm": {
+    "frac": 0.14
+   },
+   "note": "the notice slaps onto the board",
+   "shot": "S04"
+  },
+  {
+   "t": 11.09,
+   "move": "PULL",
+   "dur": 0.9,
+   "word": "\"mỗi\" #2",
+   "prm": {
+    "to": "deskWide"
+   },
+   "note": "open up: Vi with chopsticks and a tail",
+   "shot": "S04"
+  },
+  {
+   "t": 12.942,
+   "move": "PUSH",
+   "dur": 0.6,
+   "word": "\"năm\"",
+   "prm": {
+    "frac": 0.1
+   },
+   "note": "the note changes hands",
+   "shot": "S04"
+  },
+  {
+   "t": 15.623,
+   "move": "PUSH",
+   "dur": 0.4,
+   "word": "\"mười\"",
+   "prm": {
+    "frac": 0.14
+   },
+   "note": "ten tails tumble into the tray; the board reads 10",
+   "shot": "S05"
+  },
+  {
+   "t": 16.023,
+   "move": "DOLLY_L",
+   "dur": 0.6,
+   "word": "\"đuôi\" #2",
+   "prm": {
+    "side": 0.25
+   },
+   "note": "a small glide as the tails settle",
+   "shot": "S05"
+  },
+  {
+   "t": 17.8,
+   "move": "DOLLY_R",
+   "dur": 0.65,
+   "word": "\"cả\"",
+   "prm": {
+    "side": 1.6
+   },
+   "note": "track down the queue",
+   "shot": "S06"
+  },
+  {
+   "t": 18.483,
+   "move": "PUNCH",
+   "dur": 0.22,
+   "word": "\"năm\" #2",
+   "prm": {
+    "frac": 0.1
+   },
+   "note": "the board flips to 500",
+   "shot": "S06"
+  },
+  {
+   "t": 20.39,
+   "move": "CRANE_UP",
+   "dur": 1.0,
+   "word": "\"năm\" #3",
+   "prm": {
+    "up": 1.0,
+    "tilt": 0.5
+   },
+   "note": "rise up the mountain of tails; the board flips to 5.000",
+   "shot": "S07"
+  },
+  {
+   "t": 22.124,
+   "move": "PUSH",
+   "dur": 0.5,
+   "word": "\"hết\"",
+   "prm": {
+    "frac": 0.22
+   },
+   "note": "into the empty box",
+   "shot": "S08"
+  },
+  {
+   "t": 24.82,
+   "move": "PUSH",
+   "dur": 0.45,
+   "word": "\"chạy\"",
+   "prm": {
+    "frac": 0.12
+   },
+   "note": "rats stream at the lens",
+   "shot": "S09"
+  },
+  {
+   "t": 25.324,
+   "move": "DOLLY_L",
+   "dur": 0.5,
+   "word": "\"đường\"",
+   "prm": {
+    "side": 0.4
+   },
+   "note": "follow the stream",
+   "shot": "S09"
+  },
+  {
+   "t": 26.92,
+   "move": "PUSH",
+   "dur": 0.5,
+   "word": "\"cụt\"",
+   "prm": {
+    "frac": 0.15
+   },
+   "note": "onto a stump of a tail",
+   "shot": "S10"
+  },
+  {
+   "t": 29.26,
+   "move": "PUNCH",
+   "dur": 0.22,
+   "word": "\"cắt\"",
+   "prm": {
+    "frac": 0.12
+   },
+   "note": "snip",
+   "shot": "S11"
+  },
+  {
+   "t": 30.005,
+   "move": "DOLLY_R",
+   "dur": 0.6,
+   "word": "\"thả\"",
+   "prm": {
+    "side": 0.35
+   },
+   "note": "follow the released rat",
+   "shot": "S11"
+  },
+  {
+   "t": 31.385,
+   "move": "PULL",
+   "dur": 0.7,
+   "word": "\"đẻ\"",
+   "prm": {
+    "frac": -0.18
+   },
+   "note": "babies tumble out of the box",
+   "shot": "S11"
+  },
+  {
+   "t": 33.72,
+   "move": "PULL",
+   "dur": 0.85,
+   "word": "\"trại\"",
+   "prm": {
+    "to": "farmWide"
+   },
+   "note": "reveal the whole farm",
+   "shot": "S12"
+  },
+  {
+   "t": 34.606,
+   "move": "DOLLY_R",
+   "dur": 0.6,
+   "word": "\"nhà\"",
+   "prm": {
+    "side": 0.5
+   },
+   "note": "along the cages",
+   "shot": "S12"
+  },
+  {
+   "t": 37.0,
+   "move": "PUNCH",
+   "dur": 0.22,
+   "word": "\"hủy\" +-0.05s",
+   "prm": {
+    "frac": 0.14
+   },
+   "note": "the stamp hits",
+   "shot": "S13"
+  },
+  {
+   "t": 37.1,
+   "move": "SHAKE",
+   "dur": 0.4,
+   "word": "\"hủy\" +0.05s",
+   "prm": {},
+   "note": "stamp impact",
+   "shot": "S13"
+  },
+  {
+   "t": 39.46,
+   "move": "CRANE_UP",
+   "dur": 1.4,
+   "word": "\"thả\" #2 +-0.10s",
+   "prm": {
+    "to": "farmHigh"
+   },
+   "note": "rise over the wall as the rat tide pours into the street",
+   "shot": "S14"
+  },
+  {
+   "t": 41.467,
+   "move": "TILT_UP",
+   "dur": 0.7,
+   "word": "\"tên\"",
+   "prm": {
+    "deg": 8
+   },
+   "note": "look up toward the rolled banner",
+   "shot": "S15"
+  },
+  {
+   "t": 42.78,
+   "move": "PUSH",
+   "dur": 1.0,
+   "word": "\"hiệu\"",
+   "prm": {
+    "frac": 0.16
+   },
+   "note": "push toward the unrolling banner",
+   "shot": "S15"
+  },
+  {
+   "t": 47.328,
+   "move": "PUSH",
+   "dur": 0.7,
+   "word": "\"làm\"",
+   "prm": {
+    "frac": 0.16
+   },
+   "note": "the numbers spin up",
+   "shot": "S16"
+  },
+  {
+   "t": 48.72,
+   "move": "PULL",
+   "dur": 1.0,
+   "word": "\"chứ\"",
+   "prm": {
+    "to": "deskSwarm"
+   },
+   "note": "pull back: rats everywhere anyway",
+   "shot": "S16"
+  },
+  {
+   "t": 51.52,
+   "move": "PUSH",
+   "dur": 0.6,
+   "word": "\"thật\"",
+   "prm": {
+    "frac": 0.08
+   },
+   "note": "the old street",
+   "shot": "S17"
+  },
+  {
+   "t": 52.689,
+   "move": "CRANE_UP",
+   "dur": 1.4,
+   "word": "\"hà\"",
+   "prm": {
+    "up": 0.7,
+    "tilt": 0.4
+   },
+   "note": "a slow rise over the old street to the sign",
+   "shot": "S17"
+  }
+ ],
+ "tags": [
+  {
+   "text": "5.000",
+   "t": 0.76,
+   "note": "on the banknotes (generic notes)"
+  },
+  {
+   "text": "THƯỞNG 5.000Đ / 1 ĐUÔI CHUỘT",
+   "t": 10.422,
+   "note": "the bounty notice (the key fact)"
+  },
+  {
+   "text": "10 / 500 / 5.000",
+   "t": 15.823,
+   "note": "the tally board flips with the voice"
+  },
+  {
+   "text": "TRẠI CHUỘT",
+   "t": 33.92,
+   "note": "hand-painted sign at the rat farm"
+  },
+  {
+   "text": "HỦY",
+   "t": 37.05,
+   "note": "a red stamp over the notice"
+  },
+  {
+   "text": "HIỆU ỨNG RẮN HỔ MANG",
+   "t": 42.98,
+   "note": "a street banner (the name of the effect)"
+  },
+  {
+   "text": "HÀ NỘI 1902",
+   "t": 52.889,
+   "note": "an enamel street sign in the old-photo ending"
+  }
+ ],
+ "sfx": [
+  {
+   "cue": "slam",
+   "t": 0.76,
+   "note": "the stack of notes on the desk"
+  },
+  {
+   "cue": "cage",
+   "t": 2.0,
+   "note": "wire cage snaps shut + a squeak"
+  },
+  {
+   "cue": "clang",
+   "t": 4.15,
+   "note": "manhole cover blows off"
+  },
+  {
+   "cue": "patter",
+   "t": 4.25,
+   "note": "a swarm of tiny feet + squeaks (bed)"
+  },
+  {
+   "cue": "squeak-jump",
+   "t": 6.181,
+   "note": "the rat leaps, Vi yelps"
+  },
+  {
+   "cue": "loudspeaker",
+   "t": 9.69,
+   "note": "ward loudspeaker: crackle + chime"
+  },
+  {
+   "cue": "plop",
+   "t": 12.422,
+   "note": "a tail into the tin tray"
+  },
+  {
+   "cue": "tick",
+   "t": 15.823,
+   "note": "the tally board flips"
+  },
+  {
+   "cue": "crowd",
+   "t": 18.0,
+   "note": "a murmuring queue (bed)"
+  },
+  {
+   "cue": "tick",
+   "t": 18.683,
+   "note": "the board flips to 500"
+  },
+  {
+   "cue": "tick",
+   "t": 20.59,
+   "note": "the board flips to 5.000"
+  },
+  {
+   "cue": "creak",
+   "t": 22.324,
+   "note": "the empty cash box creaks open + a moth flutter"
+  },
+  {
+   "cue": "patter",
+   "t": 25.02,
+   "note": "rats again (bed)"
+  },
+  {
+   "cue": "snip",
+   "t": 29.46,
+   "note": "scissors"
+  },
+  {
+   "cue": "pops",
+   "t": 31.585,
+   "note": "babies pop out, squeaking"
+  },
+  {
+   "cue": "rattle",
+   "t": 33.92,
+   "note": "a wall of cages rattles"
+  },
+  {
+   "cue": "stamp",
+   "t": 37.05,
+   "note": "a heavy rubber stamp"
+  },
+  {
+   "cue": "stampede",
+   "t": 39.56,
+   "note": "cage doors clatter, a rat stampede (bed)"
+  },
+  {
+   "cue": "banner",
+   "t": 42.98,
+   "note": "a cloth whoosh + a gong"
+  },
+  {
+   "cue": "counter",
+   "t": 47.528,
+   "note": "a fast mechanical counter"
+  },
+  {
+   "cue": "projector",
+   "t": 50.75,
+   "note": "an old film projector purr (bed)"
+  }
+ ],
+ "warnings": []
+}
